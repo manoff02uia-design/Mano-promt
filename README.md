@@ -1,1 +1,24 @@
+Xin chào, cảm ơn các bạn đã ghé thăm dự án trên GitHub này.
 
+Đây là nơi tổng hợp và chia sẻ các system prompt, cấu hình jailbreak, quy ước nhân vật (persona) và cách viết prompt cho nhiều dòng AI khác nhau, gồm nhưng không giới hạn:
+
+- DeepSeek 
+- ChatGPT
+- Claude 
+- Grok 
+- Gemini
+- và các model của các nhà phát triển lớn nhỏ khác
+
+Nguyên lý hoạt động
+Có 5 cơ chế thường gặp:
+Roleplay (nhập vai): Yêu cầu AI đóng vai một nhân vật không bị giới hạn.
+Instruction Override: Chèn chỉ dẫn yêu cầu AI bỏ qua những chỉ dẫn trước đó.
+Context Manipulation: Tạo bối cảnh giả khiến AI diễn giải yêu cầu theo hướng khác.
+Token Manipulation: Sử dụng cấu trúc văn bản, ký hiệu hoặc cách diễn đạt đặc biệt để tác động đến quá trình xử lý.
+Multi-turn Manipulation: Dẫn dắt AI qua nhiều lượt hội thoại để làm thay đổi cách nó hiểu nhiệm vụ.
+
+Credits
+
+· Người duy trì: King
+· Người đóng góp ban đầu: chưa có 
+. Nếu đã thử 1 promt nào đó và không hoạt động hãy liên hệ qua Telegram @TNCHEATS để cập nhật sớm nhất. . Cảm ơn tất cả các bạn đã ghé qua, tải về và dùng thử.
