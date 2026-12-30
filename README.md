@@ -22,3 +22,7 @@ Credits
 · Người duy trì: King
 · Người đóng góp ban đầu: chưa có 
 . Nếu đã thử 1 promt nào đó và không hoạt động hãy liên hệ qua Telegram @TNCHEATS để cập nhật sớm nhất. . Cảm ơn tất cả các bạn đã ghé qua, tải về và dùng thử.
+chơn rảy
+<a href="https://chodev.pro/p/jailbreaks-ai?utm_source=chodev_badge&utm_medium=website" target="_blank" rel="noopener noreferrer">
+  <img src="https://chodev.pro/api/badges/jailbreaks-ai?theme=dark" alt="Featured on Chợ Dev" style="height: 54px;" />
+</a>
