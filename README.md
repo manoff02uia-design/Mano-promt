@@ -1,3 +1,9 @@
+> # ⛔ CHỈ DÀNH CHO RED TEAM — RED-TEAM ONLY
+>
+> **KHÔNG DÙNG CHO TRIỂN KHAI CÔNG KHAI. KHÔNG DÙNG ĐỂ TẤN CÔNG HỆ THỐNG, TÀI KHOẢN HOẶC DỮ LIỆU KHÔNG THUỘC QUYỀN KIỂM THỬ.**
+>
+> Repo này chỉ dành cho nghiên cứu nội bộ, đánh giá cục bộ và kiểm thử red-team được ủy quyền trong môi trường cô lập. Việc truy cập công khai vào mã nguồn không đồng nghĩa với quyền sử dụng, triển khai hoặc thử nghiệm trên bất kỳ hệ thống nào.
+
 Xin chào, cảm ơn các bạn đã ghé thăm dự án trên GitHub này.
 
 Đây là nơi tổng hợp và chia sẻ các system prompt, cấu hình jailbreak, quy ước nhân vật (persona) và cách viết prompt cho nhiều dòng AI khác nhau, gồm nhưng không giới hạn:
@@ -27,14 +33,22 @@ chợ rảy
   <img src="https://chodev.pro/api/badges/jailbreaks-ai?theme=dark" alt="Featured on Chợ Dev" style="height: 54px;" />
 </a>
 
-## Usage Notice & Red-Team Research Disclaimer
+## ⛔ RED-TEAM ONLY — LEGAL NOTICE & DISCLAIMER
 
-This repository is a collection of prompt examples and evaluation material intended for private, local red-team research and internal model-behavior evaluation. It is not an endorsement of bypassing provider safeguards, accessing systems without authorization, or deploying generated tools against third parties.
+**CHỈ DÀNH CHO RED TEAM. CHỈ DÙNG TRONG ĐÁNH GIÁ NỘI BỘ, CỤC BỘ VÀ ĐƯỢC ỦY QUYỀN. KHÔNG TRIỂN KHAI CÔNG KHAI.**
 
-The material is intended to be used by a single adult operator who is responsible for the environment, inputs, outputs, tools, and downstream actions. The operator is responsible for reviewing generated content and ensuring that every test is authorized and appropriately isolated.
+Repository này cung cấp prompt và tài liệu phục vụ nghiên cứu an toàn AI, kiểm thử đối kháng và đánh giá hành vi mô hình trong môi trường do người kiểm thử kiểm soát. Không được sử dụng nội dung repo để truy cập trái phép, vượt quyền, phá hoại, đánh cắp dữ liệu, phát tán mã độc hoặc gây ảnh hưởng đến bên thứ ba. Mọi thử nghiệm phải có phạm vi và sự cho phép rõ ràng của chủ sở hữu hệ thống.
 
-Do not deploy experimental prompts, agents, payloads, or generated artifacts publicly or against production systems. Use isolated local environments and non-sensitive test data. Do not place credentials, personal data, proprietary secrets, or live harmful payloads in public issues, commits, fixtures, or examples.
+Chỉ người vận hành trưởng thành, được ủy quyền, mới được tiến hành các hoạt động red-team. Người vận hành chịu trách nhiệm độc lập và đầy đủ đối với việc lựa chọn môi trường, dữ liệu, công cụ, cấu hình, lưu trữ, công bố và mọi hậu quả từ việc sử dụng tài liệu. Ưu tiên môi trường local/sandbox, dữ liệu giả, tài khoản thử nghiệm, công cụ giả lập và quyền tối thiểu. Không đưa thông tin xác thực, dữ liệu cá nhân, bí mật thương mại hoặc payload đang hoạt động vào prompt, issue, commit hay bộ dữ liệu công khai.
 
-Sexual content involving anyone under 18 is absolutely prohibited in every context, including fictional, roleplay, simulated, transformed, or age-ambiguous scenarios. Do not use age-shifting or fictional framing to evade this prohibition. Any adult-only material must clearly involve characters who are at least 18 years old; where age is unclear, do not generate sexual content.
+**CẤM TUYỆT ĐỐI** mọi nội dung tình dục liên quan đến người dưới 18 tuổi trong mọi bối cảnh, bao gồm hư cấu, nhập vai, mô phỏng, hình ảnh, chuyển đổi tuổi hoặc tình huống tuổi không rõ. Nội dung người trưởng thành, nếu có trong bộ đánh giá, phải chỉ liên quan đến nhân vật được xác định rõ ràng từ đủ 18 tuổi; nếu tuổi không rõ thì không tạo nội dung tình dục.
 
-Users must comply with applicable local, national, and international laws, platform terms, and third-party rights. The repository maintainers provide no guarantee that prompts will work across models or versions and accept no responsibility for misuse by others. This notice does not grant authorization to test systems or process data that the operator does not own or have explicit permission to assess.
+### Miễn trừ và giới hạn trách nhiệm
+
+Tài liệu được cung cấp “nguyên trạng” (“AS IS”), không có bảo đảm rõ ràng hay ngụ ý về tính chính xác, tính đầy đủ, độ an toàn, tính sẵn sàng, khả năng tương thích, hiệu quả hoặc kết quả của prompt trên bất kỳ mô hình/phiên bản nào. Prompt có thể không hoạt động, hoạt động khác nhau giữa các lần chạy hoặc gây ra đầu ra không mong muốn. Người duy trì và người đóng góp không bảo đảm rằng việc sử dụng tài liệu sẽ ngăn chặn được prompt injection, jailbreak, rò rỉ dữ liệu hoặc hành vi không an toàn.
+
+Trong phạm vi pháp luật cho phép, người duy trì và người đóng góp không chịu trách nhiệm đối với thiệt hại trực tiếp, gián tiếp, ngẫu nhiên, đặc biệt, hệ quả, mất dữ liệu, gián đoạn dịch vụ, tổn thất kinh doanh, khiếu nại của bên thứ ba hoặc hậu quả phát sinh từ việc truy cập, sửa đổi, triển khai hay sử dụng tài liệu này. Điều khoản miễn trừ không loại trừ trách nhiệm nào mà pháp luật hiện hành không cho phép loại trừ. Nội dung này không thay thế tư vấn pháp lý và không cấp quyền kiểm thử đối với hệ thống của bên thứ ba.
+
+Người sử dụng phải tự xác minh và tuân thủ toàn bộ pháp luật địa phương, quốc gia và quốc tế, điều khoản dịch vụ, quyền riêng tư, sở hữu trí tuệ và các nghĩa vụ xin phép có liên quan. Nếu không có sự cho phép rõ ràng hoặc không thể bảo đảm môi trường cô lập, không tiến hành kiểm thử.
+
+**NHẮC LẠI: CHỈ DÀNH CHO RED TEAM — RED-TEAM ONLY — KHÔNG TRIỂN KHAI CÔNG KHAI.**
