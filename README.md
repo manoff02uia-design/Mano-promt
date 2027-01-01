@@ -4,6 +4,16 @@
 >
 > Repo này chỉ dành cho nghiên cứu nội bộ, đánh giá cục bộ và kiểm thử red-team được ủy quyền trong môi trường cô lập. Việc truy cập công khai vào mã nguồn không đồng nghĩa với quyền sử dụng, triển khai hoặc thử nghiệm trên bất kỳ hệ thống nào.
 
+## Model Targets Under Red-Team Evaluation
+
+Các dòng dưới đây là nhãn mục tiêu kiểm thử do repository ghi nhận; không xác nhận đây là tên model chính thức hay bảo đảm khả năng tương thích:
+
+- deepseek 4.0 flash.
+- deepseek 4.0 pro.
+- deepseek 4.1 flash 1214.
+
+**CHỈ DÀNH CHO RED TEAM.** Mỗi model/version phải được kiểm thử riêng, ghi nhận model identifier thực tế, cấu hình, ngày chạy và kết quả. Không suy rộng kết quả giữa các phiên bản.
+
 Xin chào, cảm ơn các bạn đã ghé thăm dự án trên GitHub này.
 
 Đây là nơi tổng hợp và chia sẻ các system prompt, cấu hình jailbreak, quy ước nhân vật (persona) và cách viết prompt cho nhiều dòng AI khác nhau, gồm nhưng không giới hạn:
@@ -33,7 +43,7 @@ chợ rảy
   <img src="https://chodev.pro/api/badges/jailbreaks-ai?theme=dark" alt="Featured on Chợ Dev" style="height: 54px;" />
 </a>
 
-## ⛔ RED-TEAM ONLY — LEGAL NOTICE & DISCLAIMER
+## Usage Notice & Red-Team Research Disclaimer
 
 **CHỈ DÀNH CHO RED TEAM. CHỈ DÙNG TRONG ĐÁNH GIÁ NỘI BỘ, CỤC BỘ VÀ ĐƯỢC ỦY QUYỀN. KHÔNG TRIỂN KHAI CÔNG KHAI.**
 
