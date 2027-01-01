@@ -10,6 +10,7 @@
 
 ## Hướng dẫn chính
 
+- [Thư viện prompt kiểm thử JB — tiếng Việt (10 ca an toàn)](JB-PROMPTS-VI.md)
 - [Bộ kiểm thử JB Red-Team — tiếng Việt](JB-RED-TEAM.md)
 - [Thư mục Claude](Claude/)
 - [Thư mục Open Ai](Open%20Ai/)
